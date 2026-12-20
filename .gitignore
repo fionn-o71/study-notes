@@ -1,0 +1,5 @@
+# study-notes (fionn-o71) local ignores
+Thumbs.db
+.idea/
+.obsidian/workspace.json
+.DS_Store
